@@ -2,10 +2,45 @@
 //
 
 #include <iostream>
+#include <iomanip>
+
+
 
 int main()
 {
-    std::cout << "Hello World!\n";
+    double propertyValue;
+    double assessedValue;
+    double priooptyTax;
+    const double ASSESSMENT_FACTOR = .6;
+    const double TAX_RATE = .0075;
+    //Input propertyValue
+    
+    std::cout << "This program calculates property tax and assessed\n";
+    std::cout << "value then displays it to the user" << std::endl;
+    std::cout << "Please enter a property Value:";
+    
+    std::cin >> propertyValue;
+    //  assessedValue = propertyValue * .6
+     
+    assessedValue = propertyValue * ASSESSMENT_FACTOR;
+    
+    //  propertyTax = assessedValue * .0075
+    
+    priooptyTax = assessedValue * TAX_RATE;
+    
+    //  output assessedValue
+    //  output propertyTax
+
+
+    std::cout << std::fixed << std::setprecision(2);
+    std::cout << "The assessed value of the property is $" << assessedValue;
+    std::cout << std::endl;
+    std::cout << "The tax for property is $" << priooptyTax;
+    std::cout << std::endl;
+
+
+
+    return 0;
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
