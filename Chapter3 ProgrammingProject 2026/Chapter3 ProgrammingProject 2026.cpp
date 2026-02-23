@@ -5,7 +5,23 @@
 
 int main()
 {
-    std::cout << "Hello World!\n";
+    double dollars;
+    int quarters,dimes,nickles,pennies;
+    //Input dollars
+    std::cin >> dollars;
+    quarters = dollars / .25;
+    dimes = dollars / .10;
+    nickles = dollars / .05;
+    pennies = dollars / .01;
+
+    std::cout << quarters << std::endl;
+    std::cout << dimes << std::endl;
+    std::cout << nickles << std::endl;
+    std::cout << pennies << std::endl;
+       
+
+    return 0;
+
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
